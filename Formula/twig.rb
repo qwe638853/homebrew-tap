@@ -5,23 +5,23 @@ class Twig < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/qwe638853/twig/releases/download/v0.1.0/twig-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "281f28e3b76ad09318abe15aed779c2a5e6199271aa34144a60f79edbeed2340"
+      url "https://github.com/qwe638853/twig/releases/download/v0.1.1/twig-0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "7b9655a4917d2c6d23957d5f1dbe86eb0643580f7f84c9d66c2454ba268cc6c8"
     end
     on_intel do
-      url "https://github.com/qwe638853/twig/releases/download/v0.1.0/twig-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "022be7814a4b3f2328003bedca14fd63809a71c577db94fa029d99b08b26cdec"
+      url "https://github.com/qwe638853/twig/releases/download/v0.1.1/twig-0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "a21f244599288e885ed04fd7087cc6329b50c909626edd37382cc113a6b132b9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/qwe638853/twig/releases/download/v0.1.0/twig-0.1.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b247765f680050e40b646dc5307cb8d6b1be390234357c2260743de42921d29e"
+      url "https://github.com/qwe638853/twig/releases/download/v0.1.1/twig-0.1.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1c07ba0ad22cf847babfbb27920ff31e75ce3ae089fe5a5b0b0b0dfdaffbc00a"
     end
     on_intel do
-      url "https://github.com/qwe638853/twig/releases/download/v0.1.0/twig-0.1.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "123e411b726ae2658191d432ec99606ef89b03c92c418ce52a225320a386b9d5"
+      url "https://github.com/qwe638853/twig/releases/download/v0.1.1/twig-0.1.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "45cefea0a19965f941d2c4536b5589bb921cdcaa1c0846cfa6448e1790db4875"
     end
   end
 
